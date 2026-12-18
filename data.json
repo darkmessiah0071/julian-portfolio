@@ -1,0 +1,531 @@
+{
+  "_readme": "Site content. Edit this file to update the site; counts on the page are worked out from these lists. See MAINTAINING.md.",
+  "stats": {
+    "gamesLabel": "20+",
+    "websitesLabel": "100s",
+    "fieldYears": 10
+  },
+  "store": {
+    "url": "https://payhip.com/cozycornergames",
+    "totalListings": 19
+  },
+  "skills": [
+    {
+      "group": "AI & prompt engineering",
+      "color": "#ff4a3d",
+      "items": [
+        "Claude",
+        "Claude API",
+        "Grok API",
+        "Gemini Nano",
+        "Chrome Prompt API",
+        "ChatGPT",
+        "Copilot",
+        "Prompt engineering"
+      ]
+    },
+    {
+      "group": "Automation & integration",
+      "color": "#2e6f8e",
+      "items": [
+        "n8n",
+        "LLM API integration",
+        "Shopify",
+        "Firebase",
+        "ExtPay"
+      ]
+    },
+    {
+      "group": "Programming",
+      "color": "#f2c14e",
+      "items": [
+        "JavaScript",
+        "Python",
+        "React / Vite",
+        "Flutter / Dart",
+        "HTML / CSS",
+        "C++"
+      ]
+    },
+    {
+      "group": "Game development",
+      "color": "#ff4a3d",
+      "items": [
+        "GameMaker",
+        "Unreal Engine",
+        "HTML5 Canvas",
+        "Pixel art",
+        "Game UI design",
+        "Smaller indie engines"
+      ]
+    },
+    {
+      "group": "Video, 3D & design",
+      "color": "#b7791f",
+      "items": [
+        "Sony Vegas Pro · 1,000+ hours",
+        "Video editing",
+        "Blender",
+        "Photoshop",
+        "GIMP",
+        "Print & planner design"
+      ]
+    },
+    {
+      "group": "Platforms & systems",
+      "color": "#3ddc84",
+      "items": [
+        "Chrome Web Store",
+        "Cloudflare Pages",
+        "GitHub",
+        "Payhip",
+        "Microsoft Windows",
+        "Android",
+        "Microsoft 365"
+      ]
+    },
+    {
+      "group": "Security & infrastructure",
+      "color": "#10171b",
+      "items": [
+        "CCTV",
+        "Access control",
+        "Intruder alarms",
+        "Door entry",
+        "Cat5–Cat7 cabling",
+        "Fibre splicing",
+        "Comms rooms",
+        "Hardware repair"
+      ]
+    },
+    {
+      "group": "Leadership & delivery",
+      "color": "#6f828b",
+      "items": [
+        "Site supervision",
+        "SSSTS certified",
+        "Multi-site coordination",
+        "Client support",
+        "Troubleshooting"
+      ]
+    }
+  ],
+  "featured": [
+    {
+      "name": "Riftspinner",
+      "kind": "Browser game",
+      "desc": "A free survival shooter with thirteen rigs, two maps, loot, achievements and leaderboards. Plays on phone and desktop.",
+      "url": "https://riftspinner.com",
+      "linkText": "Play at riftspinner.com",
+      "thumb": "rift",
+      "tags": [
+        "JavaScript",
+        "HTML / CSS",
+        "Claude"
+      ]
+    },
+    {
+      "name": "BestCraft AI",
+      "kind": "Chrome extension and website",
+      "desc": "An AI Minecraft assistant for crafting recipes, mob strategies, redstone and building tips. Version 1.4.0, December 2026.",
+      "url": "https://bestcraftai.com",
+      "linkText": "Visit bestcraftai.com",
+      "thumb": "craft",
+      "tags": [
+        "Gemini Nano",
+        "Chrome Prompt API",
+        "JavaScript",
+        "Chrome Web Store"
+      ]
+    },
+    {
+      "name": "CableIQ",
+      "kind": "Desktop app",
+      "desc": "Built for UK cabling contractors: AI-assisted job costing, materials estimation and project documentation, drawn from years on site.",
+      "url": null,
+      "linkText": null,
+      "thumb": "cable",
+      "tags": [
+        "React / Vite",
+        "LLM API integration",
+        "Cat5–Cat7 cabling"
+      ]
+    },
+    {
+      "name": "FlashForge AI",
+      "kind": "Chrome extension",
+      "desc": "Turns any study page into flashcards, cloze deletions, a multiple-choice quiz and a seven-day revision plan, all on-device.",
+      "url": "https://chromewebstore.google.com/detail/flashforge-ai-%E2%80%93-flashcard/bbnccbifhahnefefaianiamoeelbeepi",
+      "linkText": "View on Chrome Web Store",
+      "thumb": "flash",
+      "tags": [
+        "Gemini Nano",
+        "Chrome Prompt API",
+        "JavaScript",
+        "Chrome Web Store"
+      ]
+    },
+    {
+      "name": "MysticTap",
+      "kind": "Chrome extension",
+      "desc": "Daily tarot readings with single-card, three-card and Celtic Cross spreads, interpreted by on-device AI. Version 1.4.2, December 2026.",
+      "url": "https://chromewebstore.google.com/detail/mystictap-%E2%80%94-tarot-card-re/cghicghdampjcpclghakdkcachibdkko",
+      "linkText": "View on Chrome Web Store",
+      "thumb": "tarot",
+      "tags": [
+        "Gemini Nano",
+        "ExtPay",
+        "JavaScript",
+        "Chrome Web Store"
+      ]
+    },
+    {
+      "name": "ResumeForge AI",
+      "kind": "Chrome extension",
+      "desc": "Tailors a resume and cover letter to any job posting with on-device Gemini Nano, so personal data never leaves the machine.",
+      "url": "https://chromewebstore.google.com/detail/resumeforge-ai/nelneiognndccpcepeafbiafllbloage",
+      "linkText": "View on Chrome Web Store",
+      "thumb": "resume",
+      "tags": [
+        "Gemini Nano",
+        "Chrome Prompt API",
+        "ExtPay",
+        "Chrome Web Store"
+      ]
+    }
+  ],
+  "games": [
+    {
+      "slug": "rack-empire",
+      "name": "Rack Empire",
+      "desc": "Idle tycoon: grow one mini PC into a data centre on Mars",
+      "genre": "idle",
+      "comingSoon": false
+    },
+    {
+      "slug": "ashwing",
+      "name": "Ashwing",
+      "desc": "Hatch a dragon, hunt, hide, grow and burn your way to a crown",
+      "genre": "action",
+      "comingSoon": false
+    },
+    {
+      "slug": "blood-and-bourbon",
+      "name": "Blood & Bourbon",
+      "desc": "Build a Prohibition-era bootlegging empire in Port Marlow",
+      "genre": "strategy",
+      "comingSoon": false
+    },
+    {
+      "slug": "ludus-magnus",
+      "name": "Ludus Magnus",
+      "desc": "Run a gladiator school and command fighters live in the arena",
+      "genre": "strategy",
+      "comingSoon": false
+    },
+    {
+      "slug": "treadfall",
+      "name": "Treadfall",
+      "desc": "Armoured tank survival: angle your hull and flank the heavies",
+      "genre": "action",
+      "comingSoon": false
+    },
+    {
+      "slug": "rotor-rogue",
+      "name": "Rotor Rogue",
+      "desc": "Helicopter roguelike with random battlefields and three bosses",
+      "genre": "rogue",
+      "comingSoon": false
+    },
+    {
+      "slug": "deepvein",
+      "name": "Deepvein",
+      "desc": "Digging roguelike: haul ore and dig down to the Heart",
+      "genre": "rogue",
+      "comingSoon": false
+    },
+    {
+      "slug": "nox-aeterna",
+      "name": "Nox Aeterna",
+      "desc": "Rise as a vampire in 46 AD Britannia and outlive Rome",
+      "genre": "strategy",
+      "comingSoon": false
+    },
+    {
+      "slug": "waking-oracle",
+      "name": "The Waking Oracle",
+      "desc": "Wake for seven days every century and shape a society",
+      "genre": "strategy",
+      "comingSoon": false
+    },
+    {
+      "slug": "slipstream",
+      "name": "Slipstream",
+      "desc": "Five-lane space runner: graze hazards and Phase Burst through",
+      "genre": "action",
+      "comingSoon": false
+    },
+    {
+      "slug": "pay-dirt-yukon",
+      "name": "Pay Dirt: Yukon",
+      "desc": "Klondike gold-mining management in a toy-block world",
+      "genre": "idle",
+      "comingSoon": true
+    }
+  ],
+  "websites": [
+    {
+      "domain": "businessaify.com",
+      "desc": "AI automation consultancy with a live savings calculator",
+      "image": "s-baify"
+    },
+    {
+      "domain": "cozycornergames.com",
+      "desc": "Game studio with an interactive lamp-lit hero",
+      "image": "s-cozy"
+    },
+    {
+      "domain": "riftspinner.com",
+      "desc": "Game hub with daily tasks and live stats",
+      "image": "rs-title"
+    },
+    {
+      "domain": "bestcraftai.com",
+      "desc": "Landing page for the BestCraft extension",
+      "image": "s-bestcraft"
+    },
+    {
+      "domain": "cgsecurityinstallers.com",
+      "desc": "Installer site with a live quote builder",
+      "image": "s-cg"
+    }
+  ],
+  "products": [
+    {
+      "kind": "pack",
+      "name": "Winter Hearth Pixel UI Kit",
+      "desc": "243 snowy RPG sprites and 48 icons",
+      "image": "p-hearth",
+      "payhipId": "QCZ8p"
+    },
+    {
+      "kind": "pack",
+      "name": "Honeycrumb UI",
+      "desc": "Cozy pixel-art UI kit for web games",
+      "image": "p-honey",
+      "payhipId": "zaZQu"
+    },
+    {
+      "kind": "pack",
+      "name": "Frostline Winter Icons",
+      "desc": "128 pixel icons at 32×32 in 8 categories",
+      "image": "p-icons",
+      "payhipId": "RI4A8"
+    },
+    {
+      "kind": "pack",
+      "name": "Frostline Villagers",
+      "desc": "Winter character sprites for 16×16 tile games",
+      "image": "p-villagers",
+      "payhipId": "go7mF"
+    },
+    {
+      "kind": "pack",
+      "name": "Frostline Pixel Tileset",
+      "desc": "16×16 top-down winter tiles for RPGs",
+      "image": "p-tiles",
+      "payhipId": "IaqPt"
+    },
+    {
+      "kind": "template",
+      "name": "Browser Game Jam Starter",
+      "desc": "HTML5 canvas template in plain JS, plus a free Lite version",
+      "image": "p-jam",
+      "payhipId": "Z7dJT"
+    },
+    {
+      "kind": "digital",
+      "name": "Cozy Winter Live Wallpapers",
+      "desc": "12 animated loops for phone and 4K desktop",
+      "image": "d-live",
+      "payhipId": "kZbez"
+    },
+    {
+      "kind": "digital",
+      "name": "Cozy Winter Wallpapers",
+      "desc": "12 designs with 2027 calendar versions",
+      "image": "d-walls",
+      "payhipId": "3KduR"
+    },
+    {
+      "kind": "digital",
+      "name": "2027 Cozy Digital Sticker Pack",
+      "desc": "321 stickers for GoodNotes, Notability and print",
+      "image": "d-stickers",
+      "payhipId": "Hagpk"
+    },
+    {
+      "kind": "digital",
+      "name": "2027 Cozy Reset Kit",
+      "desc": "44-page planner, habit tracker and vision board",
+      "image": "d-reset",
+      "payhipId": "OaNR9"
+    },
+    {
+      "kind": "digital",
+      "name": "31-Day Small Joys Tracker",
+      "desc": "Printable habit, mood and gratitude tracker",
+      "image": "d-joys",
+      "payhipId": "WmUBS"
+    },
+    {
+      "kind": "digital",
+      "name": "31-Day Plant-Based January Planner",
+      "desc": "Printable meal planner",
+      "image": "d-plant",
+      "payhipId": "pZkxU"
+    },
+    {
+      "kind": "digital",
+      "name": "31-Day Alcohol-Free Challenge Tracker",
+      "desc": "Printable January habit and savings tracker",
+      "image": "d-alcohol",
+      "payhipId": "WPjw0"
+    }
+  ],
+  "extensions": [
+    {
+      "name": "MailBrief",
+      "desc": "Summarises Gmail threads and drafts replies",
+      "category": "ai",
+      "storeUrl": "https://chromewebstore.google.com/detail/mailbrief-%E2%80%93-ai-email-summ/bnlephhfbbkeklegfinnjemibananppl"
+    },
+    {
+      "name": "AiGodPrompts",
+      "desc": "Rewrites rough prompts for Claude, Grok and ChatGPT",
+      "category": "ai",
+      "storeUrl": "https://chromewebstore.google.com/detail/free-claudegrokchatgpt-pr/nhfipcbbpfaacbfkggdmlbpbdpjcogce"
+    },
+    {
+      "name": "FlashForge AI",
+      "desc": "Flashcards and quizzes from any study page",
+      "category": "ai",
+      "storeUrl": "https://chromewebstore.google.com/detail/flashforge-ai-%E2%80%93-flashcard/bbnccbifhahnefefaianiamoeelbeepi"
+    },
+    {
+      "name": "TitleForge AI",
+      "desc": "On-device meta title and description writer",
+      "category": "ai",
+      "storeUrl": "https://chromewebstore.google.com/detail/titleforge-ai-%E2%80%93-title-des/bpkaeiibmcolnibpionkiekgnobgfknp"
+    },
+    {
+      "name": "ViralHook AI",
+      "desc": "Hooks, scripts and hashtags for short video",
+      "category": "ai",
+      "storeUrl": "https://chromewebstore.google.com/detail/viralhook-ai/loijpjffbmehjicallbenifboicddnag"
+    },
+    {
+      "name": "GrammarGodAi",
+      "desc": "Fixes grammar, spelling and punctuation",
+      "category": "ai",
+      "storeUrl": "https://chromewebstore.google.com/detail/grammargodai-free-grammar/dpoondaakkdjemddbbjpgkbemfnnofmj"
+    },
+    {
+      "name": "Undo-Ai",
+      "desc": "Rewrites text in a natural, human voice",
+      "category": "ai",
+      "storeUrl": "https://chromewebstore.google.com/detail/undo-ai-make-ai-work-seem/ilookhlhmjhmkmeombgkmjobijkonapp"
+    },
+    {
+      "name": "Truth Shield",
+      "desc": "Checks images for AI and manipulation signals",
+      "category": "ai",
+      "storeUrl": "https://chromewebstore.google.com/detail/truth-shield-ai-content-s/apdpmpfbinegcpnmfnkcakphkkdnmffl"
+    },
+    {
+      "name": "Screenshot Redactor Pro",
+      "desc": "Captures screenshots and hides sensitive info",
+      "category": "ai",
+      "storeUrl": "https://chromewebstore.google.com/detail/screenshot-redactor-pro/cfhlopabpmgoaghfbbgeofcdakdibdlh"
+    },
+    {
+      "name": "Circular Blur Pro",
+      "desc": "Drops adjustable blur circles on any page",
+      "category": "ai",
+      "storeUrl": "https://chromewebstore.google.com/detail/circular-blur-pro/bfchaafcicgooalbkhhoiaafepmgpkah"
+    },
+    {
+      "name": "BestCraft",
+      "desc": "AI Minecraft tips, recipes and guides",
+      "category": "game",
+      "storeUrl": "https://chromewebstore.google.com/detail/bestcraft-minecraft-tipsg/lboonnpdebnjaglpoeapkdoojdbnjbdg"
+    },
+    {
+      "name": "DeadlockMaster AI",
+      "desc": "Stats, hero guides and an AI coach for Deadlock",
+      "category": "game",
+      "storeUrl": "https://chromewebstore.google.com/detail/deadlockmaster-ai-stats-g/pkdcdgnadaglbcjhffdmodhhlbncbcjk"
+    },
+    {
+      "name": "MysticTap",
+      "desc": "Daily tarot readings with on-device AI",
+      "category": "life",
+      "storeUrl": "https://chromewebstore.google.com/detail/mystictap-%E2%80%94-tarot-card-re/cghicghdampjcpclghakdkcachibdkko"
+    },
+    {
+      "name": "FridgeGenius",
+      "desc": "Recipes from the ingredients you already have",
+      "category": "life",
+      "storeUrl": "https://chromewebstore.google.com/detail/fridgegenius-best-free-ai/dikpoohdpkacbdnngecfhcjnahdccbjd"
+    },
+    {
+      "name": "CurdCraft AI",
+      "desc": "Cheese encyclopedia, pairings and board builder",
+      "category": "life",
+      "storeUrl": "https://chromewebstore.google.com/detail/curdcraft-ai-best-free-ch/dcohkaopogjacpmmbbekkehlpedigebn"
+    },
+    {
+      "name": "AstroVibe AI",
+      "desc": "Daily horoscopes and natal charts",
+      "category": "life",
+      "storeUrl": "https://chromewebstore.google.com/detail/astrovibe-ai-%E2%80%93-the-best-d/omfeneajonagaggoaahgdiinanobogie"
+    },
+    {
+      "name": "PanchangPulse",
+      "desc": "Daily Vedic Panchang details",
+      "category": "life",
+      "storeUrl": "https://chromewebstore.google.com/detail/panchangpulse-%E2%80%93-best-dail/kngfilhmnbillfloebpiclaklobnnjef"
+    },
+    {
+      "name": "PurrFresh",
+      "desc": "A new cat photo every day",
+      "category": "life",
+      "storeUrl": "https://chromewebstore.google.com/detail/purrfresh-daily-cat-photo/mdkenbajidgplficinngoiicipjlepof"
+    },
+    {
+      "name": "DogOfTheDay",
+      "desc": "A new dog photo with breed info daily",
+      "category": "life",
+      "storeUrl": "https://chromewebstore.google.com/detail/dogoftheday-best-free-dog/cpmajgiccgapmoidhhflghmpffekkgfb"
+    },
+    {
+      "name": "ResumeForge AI",
+      "desc": "Tailors resumes and cover letters on-device",
+      "category": "career",
+      "storeUrl": "https://chromewebstore.google.com/detail/resumeforge-ai/nelneiognndccpcepeafbiafllbloage"
+    },
+    {
+      "name": "ProspectPane",
+      "desc": "LinkedIn CRM sidebar with pipeline and reminders",
+      "category": "career",
+      "storeUrl": "https://chromewebstore.google.com/detail/prospectpane-%E2%80%93-linkedin-c/mlkfakifllnolibhjnodaggjpnmjhojb"
+    }
+  ],
+  "alsoBuiltExtensions": [
+    "ResumeTailor Pro",
+    "MatchForge AI",
+    "RepoLens",
+    "PromptCraft AI",
+    "AI Video Summarizer"
+  ]
+}
