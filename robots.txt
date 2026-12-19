@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://darkmessiah0071.github.io/julian-portfolio/sitemap.xml
+Sitemap: https://julianoosthuizen.com/sitemap.xml
