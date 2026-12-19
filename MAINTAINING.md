@@ -1,6 +1,6 @@
 # Maintaining the Julian Oosthuizen portfolio site
 
-All lists and numbers on the site come from **`data.json`**. To update the site, edit that file only. `index.html` does the layout and works the counts out for itself, so you never edit numbers in the HTML.
+All lists and numbers on the site come from **`data.json`**. To update the site, edit that file only. `js/site.js` does the layout and works the counts out for itself, so you never edit numbers in the HTML.
 
 ## Counts that update themselves
 

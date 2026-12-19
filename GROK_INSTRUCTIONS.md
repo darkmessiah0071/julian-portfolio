@@ -55,10 +55,28 @@ Change these only when Julian says so, or a source clearly shows it:
 
 ## Bigger changes
 
-For layout or design changes, `index.html` holds all the CSS and JavaScript in one file. Keep its look:
+The code is split into files. Keep it that way:
+
+- `index.html`: page structure, SEO tags (title, description, Open Graph, JSON-LD) and the security policy.
+- `css/site.css`: all styles. `js/site.js`: everything built from `data.json`. `js/counter.js` + `js/config.js`: the visitor counter.
+- `fonts/`: self-hosted fonts. Don't add Google Fonts or other outside links back.
+
+Keep its look:
 
 - dark ink background, red `#e3120b` / `#ff4a3d` accents, cyan `#7ad0f5`;
 - Sora headings and Inter body text.
+
+Security and speed rules:
+
+- **No inline `<script>` code** and no `onclick=` attributes. The page's Content-Security-Policy blocks them. Put code in `js/`.
+- Don't load scripts, fonts or trackers from other sites.
+- When you change `css/site.css` or a `js/` file, raise the `?v=` number on its link in `index.html` (and `404.html`) so browsers fetch the new copy.
+- New images: JPG, the sizes listed above, under about 100 KB.
+
+SEO rules (see SEO.md):
+
+- After any content change, set `<lastmod>` in `sitemap.xml` to today's date.
+- If the extension, game or pack totals change a lot, update the numbers in the `<meta name="description">` and in `og-image.jpg`'s text only if Julian asks.
 
 Test on a phone-width screen before you commit.
 

@@ -1,0 +1,14 @@
+{
+  "name": "Julian Oosthuizen | Portfolio",
+  "short_name": "Julian O.",
+  "description": "AI and automation engineer: Chrome extensions, browser games, websites and asset packs.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#0b1a21",
+  "theme_color": "#0b1a21",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
